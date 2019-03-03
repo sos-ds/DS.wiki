@@ -4,11 +4,11 @@
 # Par komandu:
 Mūsu komandas nosaukums - **_"Swiborg's sphere"_**
 
+_Oskars Borskis_ - prezentētājs, ideju radītājs
+
 _Elvīra Giļazutdinova_ - programmatūras izstrādātāja, testētāja
 
 _Vera Kuzmina_ - testētāja, dizaina izstrādātāja
-
-_Oskars Borskis_ - prezentētājs
 
 _Artjoms Krasovs_ - komandas iedvesmotājs
 
