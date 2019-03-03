@@ -4,9 +4,9 @@
 # Par komandu:
 Mūsu komandas nosaukums - **_"Swiborg's sphere"_**
 
-_Elvīra Giļazutdinova_ - programmatūras izstrādātājs, testētājs
+_Elvīra Giļazutdinova_ - programmatūras izstrādātāja, testētāja
 
-_Vera Kuzmina_ - testētājs, dizaina izstrādātājs
+_Vera Kuzmina_ - testētāja, dizaina izstrādātāja
 
 _Oskars Borskis_ - prezentētājs
 
@@ -16,9 +16,9 @@ _Artjoms Krasovs_ - komandas iedvesmotājs
 
 Mūsu SOS lietotne ir domāta ātrai un ērtai palīdzības dienestas izsaukšanai.
 ## Problēma:
-•	Daudz negadījumu notiek tāpēc, ka palīdzība atnāca par vēlu;
+•	Daudz negadījumu notiek tāpēc, ka palīdzība atnāca pārāk vēlu;
 
-•	Nevisi cilvēki stresa situācijās var viegli reaģēt, tāpēc arī var būt grūti apcerēties nepieciešamus numurus.
+•	Nevisi cilvēki stresa situācijās var viegli reaģēt, tāpēc arī var būt grūti atcerēties nepieciešamus numurus.
 
 # Kā tas strādā?
 Vispirms, kad lietotājs tikai lejupielādēja aplikāciju, viņam jāreģistrējas (ievadot datus par sevi, iekļaujot
@@ -27,9 +27,9 @@ Vispirms, kad lietotājs tikai lejupielādēja aplikāciju, viņam jāreģistrē
 
 ### Kās jāizdara, kad kaut kas noticis?
 
-•	Jāktivizē GPS,
+•	Jāaktivizē GPS,
 
-•	Jātvēr aplikāciju,
+•	Jāatvēr aplikāciju,
 
 •	Uzspiest uz pogu, kas atbilst vajadzīgajām dienestām.
 
