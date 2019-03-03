@@ -12,7 +12,7 @@ _Vera Kuzmina_ - testētāja, dizaina izstrādātāja
 
 _Artjoms Krasovs_ - komandas iedvesmotājs
 
-# Idēja:
+# Ideja:
 
 Mūsu SOS lietotne ir domāta ātrai un ērtai palīdzības dienestas izsaukšanai.
 ## Problēma:
