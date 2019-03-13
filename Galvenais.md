@@ -40,6 +40,8 @@ glābšanas dienestam, palika tikai pateikt, kas tieši noticis.
 ![Sequence diagram](https://raw.githubusercontent.com/sos-ds/DS/master/Presentations/Sequence%20diagram.jpg)
 ## Entity Relationship Diagram
 ![Entity Relationship Diagram](https://raw.githubusercontent.com/sos-ds/DS/master/Presentations/Entity%20Relationship%20Diagram.jpg)
+## Business Process Model and Notation
+![BPMN](https://raw.githubusercontent.com/sos-ds/DS/master/Presentations/BPMN.png)
 
 # Kodi
 Visus kodus var apskatīt šeit: https://github.com/sos-ds/DS
