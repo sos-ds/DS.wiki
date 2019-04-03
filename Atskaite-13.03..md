@@ -1,2 +1,2 @@
 ### Video atskaiti Jūs varat apskatīt, uzspiežot apakšejo attēlu
-[![Atskaite](https://raw.githubusercontent.com/sos-ds/DS/master/Presentations/video%20preview.jpg)](https://www.youtube.com/watch?v=boF#o4KuvXF8)
+[![Atskaite](https://raw.githubusercontent.com/sos-ds/DS/master/Presentations/video%20preview.jpg)](https://www.youtube.com/watch?v=5fWXn0gdOa8)
