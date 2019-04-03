@@ -10,6 +10,7 @@ _Elvīra Giļazutdinova_ - programmatūras izstrādātāja, dizaina izstrādāt�
 
 _Vera Kuzmina_ - testētāja, optimizētāja
 
+_Artjoms Krasovs_ - testētājs, palīgprogrammētājs
 
 # Ideja:
 
